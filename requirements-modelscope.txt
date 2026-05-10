@@ -1,0 +1,5 @@
+# Optional: ModelScope hub backend (China-friendly model downloads).
+# Install after requirements.txt:
+#   pip install -r requirements.txt -r requirements-modelscope.txt
+
+modelscope>=1.14.0

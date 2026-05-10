@@ -1,0 +1,25 @@
+# Install PyTorch with CUDA from https://pytorch.org/get-started/locally/ first, then:
+#   pip install -r requirements.txt
+#
+# Example (CUDA 12.1):
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+#   pip install -r requirements.txt
+
+torch>=2.1.0
+transformers>=4.38.0
+accelerate>=0.27.0
+bitsandbytes>=0.43.0
+datasets>=2.16.0
+sentencepiece>=0.1.99
+protobuf>=4.25.0
+safetensors>=0.4.0
+
+lm-eval>=0.4.0
+evaluate>=0.4.0
+
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.11.0
+cvxpy>=1.4.0
+tqdm>=4.66.0
+pyyaml>=6.0.0

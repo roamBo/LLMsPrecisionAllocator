@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llms-precision-allocator"
+version = "0.2.0"
+description = "ConvexPrecision (POC): convex-optimization-driven adaptive mixed precision for LLMs."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "LLMsPrecisionAllocator contributors" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+modelscope = ["modelscope>=1.14.0"]
+
+[project.scripts]
+convexprecision = "llms_precision_allocator.cli:main"
+lpa = "llms_precision_allocator.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["llms_precision_allocator*"]
